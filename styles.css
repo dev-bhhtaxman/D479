@@ -1,0 +1,274 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #6ac0bd;
+  padding: 10px 20px;
+}
+
+.navbar img {
+  height: 40px;
+  margin-right: 15px;
+}
+
+.navbar ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 20px;
+}
+
+.navbar li {
+  display: inline;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #462c4b;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  color: #a9f05f;
+}
+
+.top_bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #6ac0bd;
+  padding: 10px 20px;
+}
+
+.top_bar img {
+  height: 40px;
+  margin-right: 15px;
+}
+
+.top_bar ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 20px;
+}
+
+.top_bar li {
+  display: inline;
+}
+
+.top_bar a {
+  text-decoration: none;
+  color: #462c4b;
+  font-weight: bold;
+}
+
+.top_bar a:hover {
+  color: #a9f05f;
+}
+
+.book_now_button {
+  width: 100px;
+  height: 100px;
+  background-color: #a9f05f;
+  border-radius: 50%;
+  position: fixed;
+  top: 120px;
+  right: 10px;
+}
+
+.basic_box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  width: 100%;
+  min-height: clamp(280px, 50vh, 520px);
+  padding: 20px;
+  background: #9ee7d7;
+  box-sizing: border-box;
+}
+
+.highlights {
+  flex: 1;
+  color: #462c4b;
+  font-size: 1rem;
+  line-height: 1.5;
+  text-align: left;
+  display: flex;
+  align-items: center;
+}
+
+.hero_img {
+  max-width: 45%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+.description {
+  width: 200px;
+  height: 200px;
+  border: 10px;
+  color: #462c4b;
+}
+
+.xtra {
+  display: block;
+  width: 100%;
+  height: 100px;
+}
+
+.basic_box_gen {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  width: 100%;
+  min-height: clamp(360px, 52vh, 620px);
+  padding: 20px;
+  background: #c18c72;
+  box-sizing: border-box;
+}
+
+.description {
+  flex: 1 1 58%;
+  min-height: 380px;
+  background: #fcebb6;
+  border-radius: 28px;
+  padding: 24px 28px;
+  color: #462c4b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 0 1px #c18c72 inset;
+}
+
+.circle_container {
+  flex: 0 1 40%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px 28px;
+  align-items: center;
+  justify-items: center;
+}
+
+.circle {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background: #ddd center/cover no-repeat;
+  box-shadow: 0 0 0 2px #724254;
+}
+
+.circle1 { grid-column: 1; grid-row: 1; }
+.circle2 { grid-column: 2; grid-row: 2; }
+.circle3 { grid-column: 1; grid-row: 3; }
+
+.circle1 { background-image: url('https://images.pexels.com/photos/753626/pexels-photo-753626.jpeg'); }
+.circle2 { background-image: url('https://images.pexels.com/photos/11434418/pexels-photo-11434418.jpeg'); }
+.circle3 { background-image: url('https://media.istockphoto.com/id/1172291222/photo/rangiroa-aerial-image-of-atoll-island-reef-motu-in-french-polynesia-tahiti.jpg?s=2048x2048&w=is&k=20&c=Y62aWUgDWe4ocaj2vknEo9mqdhPaDKaNw0kL1N8oC-E='); }
+
+.circle4 { grid-column: 2; grid-row: 1; }
+.circle5 { grid-column: 1; grid-row: 2; }
+.circle6 { grid-column: 2; grid-row: 3; }
+
+.circle4 { background-image: url('https://images.pexels.com/photos/753626/pexels-photo-753626.jpeg'); }
+.circle5 { background-image: url('https://images.pexels.com/photos/11434418/pexels-photo-11434418.jpeg'); }
+.circle6 { background-image: url('https://media.istockphoto.com/id/1172291222/photo/rangiroa-aerial-image-of-atoll-island-reef-motu-in-french-polynesia-tahiti.jpg?s=2048x2048&w=is&k=20&c=Y62aWUgDWe4ocaj2vknEo9mqdhPaDKaNw0kL1N8oC-E='); }
+
+body {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: #fcebb6;
+  margin: 0;
+  padding: 24px;
+}
+
+.contact-wrap {
+  position: relative;
+  max-width: 980px;
+  margin: 0 auto 120px;
+  padding: 100px 12px 120px;
+}
+
+.contact-card {
+  position: relative;
+  background: #fff;
+  border-radius: 28px;
+  padding: 28px 28px 36px;
+  box-shadow: 0 8px 24px rgba(0,0,0,.06);
+  border: 1px solid #c18c72;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(240px, 1fr));
+  gap: 18px 28px;
+}
+
+.field label {
+  display: block;
+  font-size: .9rem;
+  margin-bottom: 6px;
+  color: #462c4b;
+}
+
+.field input,
+.field textarea {
+  width: 100%;
+  border: 1px solid #5889a2;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 1rem;
+  outline: none;
+  box-sizing: border-box;
+  background: #fff;
+}
+
+.field input:focus,
+.field textarea:focus {
+  border-color: #5fad67;
+  box-shadow: 0 0 0 3px rgba(95,173,103,.2);
+}
+
+.field.full { grid-column: 1 / -1; }
+
+.actions {
+  display: flex;
+  justify-content: right;
+  margin-top: 6px;
+}
+
+.btn {
+  border: 0;
+  border-radius: 999px;
+  padding: 12px 28px;
+  font-weight: 700;
+  background: #724254;
+  color: #fcebb6;
+  cursor: pointer;
+}
+
+.btn:hover { filter: brightness(1.05); }
+
+.badge {
+  position: absolute;
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #6ac0bd;
+  box-shadow: 0 4px 16px rgba(0,0,0,.08);
+  border: 4px solid #fff;
+}
+
+.badge img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.badge.tl { top: 0; left: 0; transform: translate(-35%, -40%); }
+.badge.tr { top: 0; right: 0; transform: translate(35%, -40%); }
+.badge.bc { bottom: 0; left: 50%; transform: translate(-50%, 50%); }
